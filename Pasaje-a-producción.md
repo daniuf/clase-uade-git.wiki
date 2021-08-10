@@ -1,0 +1,3 @@
+Estos son los pasos a seguir antes de poder hacer un deploy a entorno productivo
+
+........
